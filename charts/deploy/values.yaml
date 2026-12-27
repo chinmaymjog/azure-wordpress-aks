@@ -6,6 +6,9 @@ app:
   env: dev
   name: wordpress
   namespace: wordpress
+  # Set to false when the namespace is created outside the chart, for example
+  # by `helm --create-namespace`.
+  createNamespace: true
   image:
     registry: ""
     repository: ""
@@ -36,6 +39,8 @@ database:
   db_name: ""
   db_user: ""
   db_pass: ""
+  # Connect over TLS. Turn off only for a MySQL server without it.
+  ssl: true
 
 # Azure Files-backed PV/PVC (see templates/pvc.yaml) - the storage account
 # key backing this is expected as a Secret named "azure-secret" with
