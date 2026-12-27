@@ -1,0 +1,9 @@
+# Traefik as the ingress controller for this chart. It serves Ingress objects
+# of class "nginx" and honours the nginx.ingress.kubernetes.io auth annotations,
+# replacing the retired ingress-nginx controller.
+providers:
+  kubernetesIngressNGINX:
+    enabled: true
+# The "nginx" IngressClass comes from ingressclass.yaml.
+ingressClass:
+  enabled: false
