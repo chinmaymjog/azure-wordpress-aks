@@ -28,5 +28,4 @@ record of - this is a working list, not an audit log.
       squashed that component's history instead of migrating it, rather
       than attempting per-secret redaction. Rotated separately outside
       this repo. (2026-09-15)
-- [x] Dropped the CI/CD requirement from `main` - `advanced` branch keeps
-      the full OIDC-based `build.yml`/`deploy.yml` pipeline (2026-09-15)
+- [x] Dropped the CI/CD requirement from `main` (2026-09-15)

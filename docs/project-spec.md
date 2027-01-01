@@ -17,9 +17,8 @@ and a Helm chart driving Kubernetes deployment.
 
 ## Non-Goals
 
-- Automated CI/CD on this branch - see the `advanced` branch for the
-  OIDC-based GitHub Actions pipeline.
-- Multi-environment (dev/preprod/prod) support on this branch.
+- Automated CI/CD.
+- Multi-environment (dev/preprod/prod) support.
 
 ## Success Criteria
 
