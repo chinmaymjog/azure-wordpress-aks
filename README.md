@@ -35,11 +35,6 @@ See each subdirectory's own README for details. The companion
 repo provisions everything this deploys onto: the AKS cluster, ACR, and
 managed MySQL database.
 
-Want automated CI/CD instead of running the commands below by hand? Check
-out the [`advanced` branch](https://github.com/chinmaymjog/azure-wordpress-aks/tree/advanced)
-- GitHub Actions workflows that build/push/deploy via OIDC, with a
-dev/preprod/prod environment model.
-
 ## 🏗️ How It Fits Together
 
 ```mermaid

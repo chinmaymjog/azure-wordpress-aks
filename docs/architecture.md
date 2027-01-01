@@ -23,13 +23,13 @@ the site image onto AKS. See the diagram in `README.md`.
 
 ## Key Decisions
 
-- **Decision:** No CI/CD pipeline on this branch - `az acr build` and
+- **Decision:** No CI/CD pipeline - `az acr build` and
   `helm upgrade --install` run by hand, documented as copy-pasteable
   commands in the README.
   **Why:** Getting a working deployment shouldn't require an Azure AD
   app registration and 8 GitHub secrets/variables first.
   **Revisit if:** You're deploying often enough that the manual commands
-  get tedious - the `advanced` branch has the full pipeline.
+  get tedious.
 - **Decision:** `imagePullSecrets` is conditional on a values flag,
   unset by default.
   **Why:** AKS's kubelet identity already has `AcrPull` on the registry
